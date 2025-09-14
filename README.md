@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Juan!
 
-<!--
-**juaanDLS/juaandls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🎓 Estudante de Ciência da Computação  
+💻 Apaixonado por tecnologia, programação e resolução de problemas  
+🚀 Sempre buscando aprender coisas novas e evoluir como desenvolvedor  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Onde me encontrar
+- 💼 [LinkedIn](https://www.linkedin.com/in/juan-de-lima-silva/))  
+- 📧 Email: juandelima21@outlook.com 
+
+---
+
+✨ *"Sempre em busca do próximo desafio."*  
