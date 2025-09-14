@@ -6,7 +6,7 @@
 🚀 Sempre buscando aprender coisas novas e evoluir como desenvolvedor  
 
 ## 🌐 Onde me encontrar
-- 💼 [LinkedIn](https://www.linkedin.com/in/juan-de-lima-silva/))  
+- 💼 [LinkedIn](https://www.linkedin.com/in/juan-de-lima-silva/)  
 - 📧 Email: juandelima21@outlook.com 
 
 ---
